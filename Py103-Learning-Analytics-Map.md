@@ -1,7 +1,7 @@
 # Precision Teaching And Learning(Py103学习分析)
 
-+ [研究计划](https://github.com/leiyunhe/PrecisionTeachingAndLearning/blob/master/DevPlan.md)
-+ [功能需求书](https://github.com/leiyunhe/PrecisionTeachingAndLearning/blob/master/FunctionalRequirement.md)
++ [研究计划](https://github.com/leiyunhe/PrecisionTeachingAndLearning/blob/master/doc/DevPlan.md)
++ [功能需求书](https://github.com/leiyunhe/PrecisionTeachingAndLearning/blob/master/doc/FunctionalRequirement.md)
 + [项目仓库](https://github.com/leiyunhe/PrecisionTeachingAndLearning)
 + 项目成果
     + V2基础版本：[成果](https://precisionteach.herokuapp.com/)   [纯净代码](https://github.com/leiyunhe/PrecisionTeching)
